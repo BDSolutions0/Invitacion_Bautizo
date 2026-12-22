@@ -24,7 +24,7 @@ window.INVITACION = {
 
   venueName: "Delegación San Juan Tomasquillo",
   venueAddress: "Manzana 001, 52688 Xalatlaco, Méx.",
-  venueTime: "17:00 P. M.",
+  venueTime: "3:00 P. M.",
   venueMapsUrl: "https://maps.app.goo.gl/P4Yw3v2Hd45jadx29",
 
   // Escribe tu número con código de país, sin +, espacios ni guiones.
