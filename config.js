@@ -19,7 +19,7 @@ window.INVITACION = {
 
   churchName: "Parroquia de la Asunción de María",
   churchAddress: "5 de Mayo Manzana 001, San Bartolo, 52680 Xalatlaco, Méx",
-  churchTime: "1:30 P. M.",
+  churchTime: "1:00 P. M.",
   churchMapsUrl: "https://maps.app.goo.gl/iLuTmeq5C3PioDwD6",
 
   venueName: "Delegacion San Juan Tomasquillo",
