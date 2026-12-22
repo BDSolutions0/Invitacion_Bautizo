@@ -4,14 +4,14 @@
   Formato de fecha: AAAA-MM-DDTHH:MM:SS
 */
 window.INVITACION = {
-  babyName: "JULIAN SAID DIAZ GONZALEZ",
+  babyName: "JULIÁN SAID DÍAZ GONZÁLEZ",
   dateText: "SÁBADO 02 DE ENERO DE 2027",
   // Fecha y hora local para la cuenta regresiva (24 horas).
   eventDate: "2027-01-02T12:00:00",
 
-  motherName: "MONTSERRAT GONZALEZ GONZALEZ",
-  fatherName: "BRANDON RAUL DIAZ LUCAS",
-  godmotherName: "ANGELICA REYES BECERRIL",
+  motherName: "MONTSERRAT GONZÁLEZ GONZÁLEZ",
+  fatherName: "BRANDON RAÚL DÍAZ LUCAS",
+  godmotherName: "ANGÉLICA REYES BECERRIL",
   godfatherName: "NOMBRE DE PADRINO",
 
   introText: "Con mucha alegría queremos compartir contigo este momento tan importante en la vida de nuestro pequeño. Tu presencia hará aún más especial esta celebración.",
@@ -22,7 +22,7 @@ window.INVITACION = {
   churchTime: "1:00 P. M.",
   churchMapsUrl: "https://maps.app.goo.gl/iLuTmeq5C3PioDwD6",
 
-  venueName: "Delegacion San Juan Tomasquillo",
+  venueName: "Delegación San Juan Tomasquillo",
   venueAddress: "Manzana 001, 52688 Xalatlaco, Méx.",
   venueTime: "17:00 P. M.",
   venueMapsUrl: "https://maps.app.goo.gl/P4Yw3v2Hd45jadx29",
